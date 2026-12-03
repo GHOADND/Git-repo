@@ -13,12 +13,12 @@ pipeline {
         }
         stage('Build Image') {
             steps {
-                sh 'docker build -t hello-web:${BUILD_NUMBER} .'
+                sh 'docker build -t my-docker-project .
             }
         }
         stage('List Image') {
             steps {
-                sh 'docker images hello-web'
+                sh 'docker images my-web-app'
             }
         }
     }
