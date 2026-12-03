@@ -13,7 +13,7 @@ pipeline {
         }
         stage('Build Image') {
             steps {
-                sh 'docker build -t my-docker-project .
+                sh 'docker build -t my-docker-project .'
             }
         }
         stage('List Image') {
