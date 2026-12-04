@@ -8,17 +8,17 @@ pipeline {
         }
         stage('Check Docker') {
             steps {
-                sh 'docker --version'
+                bat 'docker --version'
             }
         }
         stage('Build Image') {
             steps {
-                sh 'docker build -t my-docker-project .'
+                bat 'docker build -t my-docker-project .'
             }
         }
         stage('List Image') {
             steps {
-                sh 'docker images my-web-app'
+                bat 'docker images my-web-app'
             }
         }
     }
